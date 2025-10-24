@@ -1,0 +1,92 @@
+/* ---------- Utility & Reusable Classes ---------- */
+.flex { display: flex; }
+.column { display: flex; flex-direction: column; }
+.row { display: flex; flex-direction: row; }
+
+.space-between { justify-content: space-between; }
+.align-start { align-items: flex-start; }
+
+.gap-sm { gap: 5px; }
+.gap-md { gap: 20px; }
+.gap-lg { gap: 20px; }
+.gap-small { gap: 5%; }
+.gap-xlarge { gap: 32%; }
+
+.padding { padding: 20px; }
+.margin-top { margin-top: 20px; }
+.margin-top-negative { margin-top: -40px; }
+.margin-left { margin-left: 25px; }
+.margin-right-large { margin-right: 850px; }
+
+.box-shape {
+  background-color: aqua;
+  border: 2px solid black;
+}
+
+/* ---------- Section Styles ---------- */
+.container {
+  width: 100%;
+  min-height: 250px;
+}
+
+.top-row {
+  width: 100%;
+  height: 150px;
+}
+
+.top-left {
+  width: 20%;
+  height: 45%;
+}
+
+.top-center-a {
+  width: 15%;
+  height: 70%;
+}
+
+.top-right {
+  width: 10%;
+  height: 250%;
+}
+
+.top-center-b {
+  width: 36.5%;
+  height: 100px;
+  margin-top: -41px;
+  margin-left: 5px;
+}
+
+.first-line,
+.first-lineb {
+  width: 150px;
+  height: 75px;
+}
+
+.third-line {
+  width: 300px;
+  height: 170px;
+  margin-left: 35px;
+}
+
+.fourth-line {
+  width: 670px;
+  height: 80px;
+  margin-top: -19.9px;
+  margin-left: -160px;
+}
+
+.last-line,
+.last-lineb {
+  width: 120px;
+  height: 100px;
+  margin-left: 23px;
+}
+
+.final-line,
+.final-lineb {
+  width: 300px;
+  height: 100px;
+  margin-left: 23px;
+}
+
+  
